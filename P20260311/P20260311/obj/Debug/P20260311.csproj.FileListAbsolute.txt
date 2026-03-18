@@ -1,0 +1,6 @@
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\P20260311.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\MainWindow.g.cs
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\App.g.cs
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\P20260311_MarkupCompile.cache
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\P20260311_MarkupCompile.lref
+C:\Users\user\source\repos\P20260311\P20260311\obj\Debug\menuAblak.g.cs
